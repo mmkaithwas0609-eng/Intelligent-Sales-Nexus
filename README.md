@@ -1,5 +1,5 @@
 # Intelligent Sales Nexus
-### AI Sales Deal Intelligence Agent — Hindsight × CascadeFlow Hackathon
+### AI Sales Deal Intelligence Agent — Hindsight × CascadeFlow 
 
 An AI agent that behaves like a senior sales rep — remembers every 
 prospect interaction, learns from objections, tracks deals, and 
@@ -47,7 +47,5 @@ The agent recalls budget freeze, CTO approval requirement,
 implementation timing concern, and K8s buying signal — 
 all from previous conversations, without being told anything.
 
-## Hackathon
-Built for Hindsight × CascadeFlow Hackathon
 - Hindsight: persistent memory across sessions
 - CascadeFlow: intelligent model routing with cost audit trail
