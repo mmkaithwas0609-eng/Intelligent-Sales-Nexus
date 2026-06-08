@@ -1,0 +1,8 @@
+{
+  "name": "Hindsight AI",
+  "description": "An intelligent sales pipeline nexus combining Hindsight memories and CascadeFlow routing logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
